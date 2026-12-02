@@ -12,6 +12,7 @@ const TLData = {
       title: "Construction Services",
       tagline: "Construction workers, contractors, civil engineers, and related professionals.",
       icon: "construction",
+      image: "assets/images/categories/construction.jpg",
       activeCount: 18,
       popularServices: ["Civil Construction", "Structure Masonry", "Renovation & Remodeling", "Site Supervision"]
     },
@@ -20,6 +21,7 @@ const TLData = {
       title: "Plumbing Services",
       tagline: "Pipe installation, water supply systems, drainage, and plumbing repairs.",
       icon: "plumbing",
+      image: "assets/images/categories/plumbing.jpg",
       activeCount: 32,
       popularServices: ["Leak Detection & Repair", "Water Tank Installation", "Drainage Unblocking", "Bathroom Fixtures"]
     },
@@ -28,6 +30,7 @@ const TLData = {
       title: "Electrical Services",
       tagline: "Electrical installation, maintenance, wiring, and troubleshooting.",
       icon: "electrical",
+      image: "assets/images/categories/electrical.jpg",
       activeCount: 41,
       popularServices: ["Full House Wiring", "Distribution Board (DB) Setup", "Generator & UPS Wiring", "Short Circuit Repair"]
     },
@@ -36,6 +39,7 @@ const TLData = {
       title: "AC & HVAC Services",
       tagline: "Air conditioning installation, maintenance, repair, and ventilation services.",
       icon: "hvac",
+      image: "assets/images/categories/hvac.jpg",
       activeCount: 24,
       popularServices: ["Split AC Installation", "AC Gas Refill & Servicing", "Duct & Chiller Repair", "Inverter AC Diagnostics"]
     },
@@ -44,6 +48,7 @@ const TLData = {
       title: "Solar Energy Services",
       tagline: "Solar panel installation, maintenance, and related system services.",
       icon: "solar",
+      image: "assets/images/categories/solar.jpg",
       activeCount: 27,
       popularServices: ["On-Grid Solar Setup", "Hybrid Lithium Battery Backup", "Net Metering Approvals", "Solar Panel Cleaning"]
     },
@@ -52,6 +57,7 @@ const TLData = {
       title: "Wooden Door Making & Carpentry",
       tagline: "Wooden door manufacturing, fitting, repairs, and carpentry work.",
       icon: "carpentry",
+      image: "assets/images/categories/carpentry.jpg",
       activeCount: 21,
       popularServices: ["Solid Wood Door Crafting", "Door Frame Installation", "Wardrobe & Cabinet Making", "Lock Fitting & Repairs"]
     }

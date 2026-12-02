@@ -67,7 +67,7 @@
 
   <!-- Categories Detailed Grid -->
   <main class="tl-container" style="padding: 4rem var(--tl-container-pad);">
-    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 2rem;" id="categoriesGrid">
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem;" id="categoriesGrid">
       <!-- Injected via JS -->
     </div>
   </main>
@@ -139,7 +139,11 @@
 
       const cats = window.TLData.getCategories();
       grid.innerHTML = cats.map(c => `
-        <div style="background: #FFF; border: 1px solid var(--tl-border-subtle); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 14px; box-shadow: var(--tl-shadow-xs);">
+        <div style="background: #FFF; border: 1px solid var(--tl-border-subtle); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px; box-shadow: var(--tl-shadow-xs);">
+          ${c.image ? `
+          <div class="tl-category-card-media" style="margin-bottom: 4px;">
+            <img src="${c.image}" alt="${c.title}" loading="lazy">
+          </div>` : ''}
           <div style="display: flex; align-items: center; justify-content: space-between;">
             <div class="tl-category-icon-box" style="margin: 0;">
               <span data-tl-icon="${c.icon}"></span>

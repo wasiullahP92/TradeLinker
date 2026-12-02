@@ -73,36 +73,20 @@
       max-width: 580px;
     }
 
-    .tl-hero-card-visual {
-      background: var(--tl-bg-surface);
-      border: 1px solid var(--tl-border-subtle);
+    .tl-hero-visual-wrap {
       border-radius: var(--tl-radius-2xl);
-      padding: var(--tl-space-6);
+      overflow: hidden;
+      border: 1px solid var(--tl-border-subtle);
       box-shadow: var(--tl-shadow-xl);
+      background: var(--tl-bg-surface);
       position: relative;
     }
 
-    .tl-hero-stats-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: var(--tl-space-4);
-      margin-top: var(--tl-space-6);
-      padding-top: var(--tl-space-6);
-      border-top: 1px solid var(--tl-border-subtle);
-    }
-
-    .tl-hero-stat-item h4 {
-      font-size: 1.75rem;
-      color: var(--tl-navy-800);
-      font-weight: 800;
-      line-height: 1;
-    }
-
-    .tl-hero-stat-item p {
-      font-size: var(--tl-font-size-xs);
-      color: var(--tl-text-muted);
-      margin: 4px 0 0 0;
-      font-weight: 600;
+    .tl-hero-visual-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
     }
 
     /* Trust Ribbon */
@@ -297,6 +281,36 @@
       z-index: 2;
     }
 
+    .tl-provider-banner-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--tl-space-8);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (min-width: 992px) {
+      .tl-provider-banner-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .tl-provider-banner-media {
+      border-radius: var(--tl-radius-xl);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: var(--tl-shadow-xl);
+    }
+
+    .tl-provider-banner-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      aspect-ratio: 16 / 10;
+    }
+
     .tl-provider-banner h2 {
       color: #FFFFFF;
       font-size: 2.25rem;
@@ -459,53 +473,9 @@
           </div>
         </div>
 
-        <!-- Hero Graphic Visual Card -->
-        <div class="tl-hero-card-visual">
-          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-            <div style="display: flex; align-items: center; gap: 10px;">
-              <span class="tl-badge tl-badge-verified">
-                <span data-tl-icon="verified"></span> Verified Credentials
-              </span>
-              <span class="tl-badge tl-badge-premium">
-                <span data-tl-icon="crown"></span> Top Rated
-              </span>
-            </div>
-            <span style="font-size: 0.75rem; color: var(--tl-text-muted); font-weight: 600;">Pakistan Service Coverage</span>
-          </div>
-
-          <!-- Featured Snippet Card inside Hero -->
-          <div style="background: var(--tl-navy-50); border: 1px solid var(--tl-navy-100); border-radius: 14px; padding: 18px;">
-            <div style="display: flex; gap: 14px; align-items: center;">
-              <img src="https://images.unsplash.com/photo-1540569014015-19a7be504e3a?w=120&auto=format&fit=crop" alt="Featured Electrician" style="width: 52px; height: 52px; border-radius: 50%; object-fit: cover;">
-              <div style="flex: 1;">
-                <h4 style="font-size: 1.05rem; margin-bottom: 2px;">Engr. Rashid Khan</h4>
-                <div style="font-size: 0.8rem; color: var(--tl-teal-600); font-weight: 600;">Certified Electrical Engineer • 9 Yrs Exp</div>
-                <div style="display: flex; align-items: center; gap: 6px; font-size: 0.8rem; margin-top: 3px;">
-                  <span style="color: var(--tl-gold-500);"><span data-tl-icon="star"></span></span>
-                  <strong>4.9 / 5.0</strong>
-                  <span style="color: var(--tl-text-muted);">(46 Verified Reviews)</span>
-                </div>
-              </div>
-            </div>
-            <div style="margin-top: 12px; font-size: 0.85rem; color: var(--tl-text-secondary); line-height: 1.4;">
-              "Excellent electrical diagnostics and clean DB panel installation done on schedule in Islamabad."
-            </div>
-          </div>
-
-          <div class="tl-hero-stats-row">
-            <div class="tl-hero-stat-item">
-              <h4 id="statVerified">160+</h4>
-              <p>Verified Pros</p>
-            </div>
-            <div class="tl-hero-stat-item">
-              <h4 id="statJobs">1,400+</h4>
-              <p>Completed Jobs</p>
-            </div>
-            <div class="tl-hero-stat-item">
-              <h4>4.85 ★</h4>
-              <p>Customer Rating</p>
-            </div>
-          </div>
+        <!-- Hero Right-Side Image -->
+        <div class="tl-hero-visual-wrap">
+          <img src="assets/images/hero-professionals.jpg" alt="Trusted TradeLinker Professionals" class="tl-hero-visual-img">
         </div>
       </div>
 
@@ -559,6 +529,9 @@
     <div class="card-grid-6" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--tl-space-6);">
       <!-- 1. Construction Services -->
       <a href="search.html?cat=construction" class="tl-category-card" title="Browse Construction Services">
+        <div class="tl-category-card-media">
+          <img src="assets/images/categories/construction.jpg" alt="Construction Services" loading="lazy">
+        </div>
         <div class="tl-category-icon-box">
           <span data-tl-icon="construction"></span>
         </div>
@@ -569,6 +542,9 @@
 
       <!-- 2. Plumbing Services -->
       <a href="search.html?cat=plumbing" class="tl-category-card" title="Browse Plumbing Services">
+        <div class="tl-category-card-media">
+          <img src="assets/images/categories/plumbing.jpg" alt="Plumbing Services" loading="lazy">
+        </div>
         <div class="tl-category-icon-box">
           <span data-tl-icon="plumbing"></span>
         </div>
@@ -579,6 +555,9 @@
 
       <!-- 3. Electrical Services -->
       <a href="search.html?cat=electrical" class="tl-category-card" title="Browse Electrical Services">
+        <div class="tl-category-card-media">
+          <img src="assets/images/categories/electrical.jpg" alt="Electrical Services" loading="lazy">
+        </div>
         <div class="tl-category-icon-box">
           <span data-tl-icon="electrical"></span>
         </div>
@@ -589,6 +568,9 @@
 
       <!-- 4. AC and HVAC Services -->
       <a href="search.html?cat=hvac" class="tl-category-card" title="Browse AC & HVAC Services">
+        <div class="tl-category-card-media">
+          <img src="assets/images/categories/hvac.jpg" alt="AC & HVAC Services" loading="lazy">
+        </div>
         <div class="tl-category-icon-box">
           <span data-tl-icon="hvac"></span>
         </div>
@@ -599,6 +581,9 @@
 
       <!-- 5. Solar Energy Services -->
       <a href="search.html?cat=solar" class="tl-category-card" title="Browse Solar Energy Services">
+        <div class="tl-category-card-media">
+          <img src="assets/images/categories/solar.jpg" alt="Solar Energy Services" loading="lazy">
+        </div>
         <div class="tl-category-icon-box">
           <span data-tl-icon="solar"></span>
         </div>
@@ -609,6 +594,9 @@
 
       <!-- 6. Wooden Door Making & Carpentry -->
       <a href="search.html?cat=carpentry" class="tl-category-card" title="Browse Carpentry Services">
+        <div class="tl-category-card-media">
+          <img src="assets/images/categories/carpentry.jpg" alt="Door Making & Carpentry Services" loading="lazy">
+        </div>
         <div class="tl-category-icon-box">
           <span data-tl-icon="carpentry"></span>
         </div>
@@ -778,21 +766,26 @@
        ========================================================================= -->
   <section class="tl-container">
     <div class="tl-provider-banner">
-      <div class="tl-provider-banner-content">
-        <span class="tl-badge tl-badge-premium" style="margin-bottom: 1rem;">
-          <span data-tl-icon="crown"></span> Expand Your Business
-        </span>
-        <h2>Are You a Skilled Tradesperson or Contractor?</h2>
-        <p>
-          Join TradeLinker to showcase your skills, connect with high-value customers, receive structured booking requests, and build an authentic online reputation.
-        </p>
-        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
-          <a href="auth.html?mode=register&role=provider" class="tl-btn tl-btn-primary tl-btn-lg">
-            Register as Service Provider <span data-tl-icon="arrowRight"></span>
-          </a>
-          <a href="contact.html?subject=provider_inquiry" class="tl-btn tl-btn-outline-teal tl-btn-lg" style="color: #FFFFFF; border-color: rgba(255,255,255,0.4);">
-            Learn About Verification
-          </a>
+      <div class="tl-provider-banner-grid">
+        <div class="tl-provider-banner-content">
+          <span class="tl-badge tl-badge-premium" style="margin-bottom: 1rem;">
+            <span data-tl-icon="crown"></span> Expand Your Business
+          </span>
+          <h2>Are You a Skilled Tradesperson or Contractor?</h2>
+          <p>
+            Join TradeLinker to showcase your skills, connect with high-value customers, receive structured booking requests, and build an authentic online reputation.
+          </p>
+          <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+            <a href="auth.html?mode=register&role=provider" class="tl-btn tl-btn-primary tl-btn-lg">
+              Register as Service Provider <span data-tl-icon="arrowRight"></span>
+            </a>
+            <a href="contact.html?subject=provider_inquiry" class="tl-btn tl-btn-outline-teal tl-btn-lg" style="color: #FFFFFF; border-color: rgba(255,255,255,0.4);">
+              Learn About Verification
+            </a>
+          </div>
+        </div>
+        <div class="tl-provider-banner-media">
+          <img src="assets/images/provider-cta.jpg" alt="Skilled Tradesperson Partner on TradeLinker" loading="lazy">
         </div>
       </div>
     </div>

@@ -45,12 +45,12 @@ const TLCommunication = {
           if (c.isActive === undefined) { c.isActive = c.is_active; modified = true; }
           if (!c.image) {
             const defaultImages = {
-              construction: "https://images.unsplash.com/photo-1541888946425-d0fbb186156a?w=400&auto=format&fit=crop",
-              plumbing: "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=400&auto=format&fit=crop",
-              electrical: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=400&auto=format&fit=crop",
-              hvac: "https://images.unsplash.com/photo-1631545648834-58537b98bf95?w=400&auto=format&fit=crop",
-              solar: "https://images.unsplash.com/photo-1509391365360-2e959784a276?w=400&auto=format&fit=crop",
-              carpentry: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=400&auto=format&fit=crop"
+              construction: "assets/images/categories/construction.jpg",
+              plumbing: "assets/images/categories/plumbing.jpg",
+              electrical: "assets/images/categories/electrical.jpg",
+              hvac: "assets/images/categories/hvac.jpg",
+              solar: "assets/images/categories/solar.jpg",
+              carpentry: "assets/images/categories/carpentry.jpg"
             };
             c.image = defaultImages[c.slug || c.id] || "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=400&auto=format&fit=crop";
             modified = true;
@@ -87,7 +87,7 @@ const TLCommunication = {
         title: "Construction Services",
         slug: "construction",
         description: "Civil engineers, grey structure masonry, structural renovations, and site supervision.",
-        image: "https://images.unsplash.com/photo-1541888946425-d0fbb186156a?w=400&auto=format&fit=crop",
+        image: "assets/images/categories/construction.jpg",
         icon: "construction",
         display_order: 1,
         displayOrder: 1,
@@ -104,7 +104,7 @@ const TLCommunication = {
         title: "Plumbing Services",
         slug: "plumbing",
         description: "Pipe installation, acoustic leak detection, water tank fittings, and drainage unblocking.",
-        image: "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=400&auto=format&fit=crop",
+        image: "assets/images/categories/plumbing.jpg",
         icon: "plumbing",
         display_order: 2,
         displayOrder: 2,
@@ -121,7 +121,7 @@ const TLCommunication = {
         title: "Electrical Services",
         slug: "electrical",
         description: "Home electrical installation, distribution board (DB) upgrades, and short circuit repair.",
-        image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=400&auto=format&fit=crop",
+        image: "assets/images/categories/electrical.jpg",
         icon: "electrical",
         display_order: 3,
         displayOrder: 3,
@@ -138,7 +138,7 @@ const TLCommunication = {
         title: "AC and HVAC Services",
         slug: "hvac",
         description: "DC inverter AC servicing, coil chemical jet cleaning, gas charging, and chiller maintenance.",
-        image: "https://images.unsplash.com/photo-1631545648834-58537b98bf95?w=400&auto=format&fit=crop",
+        image: "assets/images/categories/hvac.jpg",
         icon: "hvac",
         display_order: 4,
         displayOrder: 4,
@@ -155,7 +155,7 @@ const TLCommunication = {
         title: "Solar Energy Services",
         slug: "solar",
         description: "Turnkey on-grid and hybrid solar installations, NEPRA net-metering, and battery backups.",
-        image: "https://images.unsplash.com/photo-1509391365360-2e959784a276?w=400&auto=format&fit=crop",
+        image: "assets/images/categories/solar.jpg",
         icon: "solar",
         display_order: 5,
         displayOrder: 5,
@@ -172,7 +172,7 @@ const TLCommunication = {
         title: "Wooden Door Making and Carpentry",
         slug: "carpentry",
         description: "Custom solid wood door crafting, architectural frames, precision lock fitting, and cabinetry.",
-        image: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=400&auto=format&fit=crop",
+        image: "assets/images/categories/carpentry.jpg",
         icon: "carpentry",
         display_order: 6,
         displayOrder: 6,
